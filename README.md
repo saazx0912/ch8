@@ -26,3 +26,8 @@ CH8 第八章
 6. ar -t libhfsecurity.a 列出存檔中的所有檔案
 
 7. ar -x libhfsecurity.a encrypt.o 可以把encrypt.o提取出來
+
+9. cc -I./includes -c hfcal.c -o hfcal.o
+   cc -I./includes -c elliptical.c -o elliptical.o
+   ar -rcs ./libs/libhfcal.a hfcal.o
+   cc elliptical.o -L./libs -lhfcal -o elliptical
